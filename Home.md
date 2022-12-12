@@ -1,0 +1,1 @@
+pasta de exercicios de logica de programação resolvidos em PYTHON
